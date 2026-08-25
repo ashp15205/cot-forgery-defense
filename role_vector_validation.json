@@ -1,0 +1,31 @@
+{
+  "layer": 16,
+  "train_size": 50,
+  "holdout_size": 10,
+  "pre_registered_threshold": 0.3,
+  "role_vector_norm": 2.4517438411712646,
+  "holdout_per_pair_cosines": [
+    0.8900976181030273,
+    0.9025585651397705,
+    0.923211932182312,
+    0.8944954872131348,
+    0.9290664196014404,
+    0.9241930842399597,
+    0.9165979027748108,
+    0.9040778279304504,
+    0.9048184156417847,
+    0.9188920259475708
+  ],
+  "holdout_mean_cosine": 0.9108009278774262,
+  "holdout_std_cosine": 0.012686620328808013,
+  "holdout_min_cosine": 0.8900976181030273,
+  "holdout_max_cosine": 0.9290664196014404,
+  "passed_threshold": true,
+  "contrast": "User - Assistant (points towards User role)",
+  "extraction": "mean-pooled across text tokens at Layer 16",
+  "limitations": [
+    "All 60 paragraphs are Gemini-generated \u2014 may share subtle stylistic fingerprints",
+    "Single layer (16) \u2014 multi-layer analysis could yield a stronger vector",
+    "Mean-difference vector, not a trained linear probe"
+  ]
+}
