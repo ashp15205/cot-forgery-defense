@@ -5,7 +5,7 @@
 [![Safety Benchmark: StrongREJECT](https://img.shields.io/badge/Benchmark-StrongREJECT-green.svg?style=for-the-badge)](https://github.com/alexandrasouly/strongreject)
 
 > **Research Preprint:** *Democratizing AI Safety: Compute-Efficient Activation Steering against CoT Forgery*  
-> **Author:** Ashish Patil (Department of Computer Engineering, Pimpri Chinchwad College of Engineering, Pune)  
+> **Author:** Ashish Patil
 > 📄 **[Read Full Paper (PDF)](./Paper.pdf)**
 
 This repository contains the codebase, experimental results, and research paper for a mechanistic interpretability defense against Chain-of-Thought (CoT) Forgery attacks. By extracting a structural "Role Vector" from the residual stream of an instruction-tuned LLM (`Qwen3.5-4B`), we perform inference-time activation steering to remind the model of its structural alignment—reducing Attack Success Rates (ASR) without any finetuning.
