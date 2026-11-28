@@ -16,7 +16,7 @@ This repository contains the codebase, experimental results, and research paper 
 1. [Project Overview](#-project-overview)
 2. [Research Paper & Citation](#-research-paper--citation)
 3. [Repository Structure](#-repository-structure)
-4. [Experimental Pipeline (Phases 1-6)](#-experimental-pipeline)
+4. [Experimental Pipeline](#-experimental-pipeline)
 5. [Key Findings & Results](#-key-findings--results)
 6. [Visualizations](#-visualizations)
 7. [Requirements & Setup](#-requirements--setup)
